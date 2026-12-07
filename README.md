@@ -8,9 +8,9 @@
 
 ---
 
-<table width="100%">
-<tr>
-<td width="55%" valign="top">
+<table width="100%" cellspacing="0" cellpadding="0" style="border: none;">
+<tr style="border: none;">
+<td width="55%" valign="top" style="border: none;">
 
 ### 🧑‍💻 About Me
 
@@ -23,18 +23,18 @@
 - 📫 [zqzqsb@gmail.com](mailto:zqzqsb@gmail.com)
 
 </td>
-<td width="45%" valign="top" align="center">
+<td width="45%" valign="top" style="border: none;">
 
 ### 📊 GitHub Stats
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Zqzqsb&theme=github_dark" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Zqzqsb&theme=default" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Zqzqsb&theme=default" alt="GitHub Stats" width="100%" />
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats-eight.vercel.app?user=Zqzqsb&theme=dark&hide_border=true" />
-  <img src="https://github-readme-streak-stats-eight.vercel.app?user=Zqzqsb&theme=default&hide_border=true" alt="Streak Stats" />
+  <img src="https://github-readme-streak-stats-eight.vercel.app?user=Zqzqsb&theme=default&hide_border=true" alt="Streak Stats" width="100%" />
 </picture>
 
 </td>
