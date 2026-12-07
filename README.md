@@ -1,15 +1,21 @@
-# Hi there, I'm Pray. 👋
+<div align="center">
 
-I'm currently a Computer Science postgraduate student at Fudan University, dedicated to crafting elegant solutions in both frontend and backend development. 
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=28&duration=3200&pause=800&color=36BCF7&center=true&vCenter=true&width=560&lines=Hi+there%2C+I%27m+Pray+%F0%9F%91%8B;Full-stack+Developer;Go+%2F+TypeScript+%2F+Rust+Learner;CS+Postgrad+%40+Fudan+University" alt="typing" />
 
-<table width="100%" style="border: none;">
+**CS postgraduate @ Fudan University · crafting elegant solutions across the stack**
+
+</div>
+
+---
+
+<table width="100%">
 <tr>
-<td align="left" valign="top" width="50%" style="border: none;">
+<td width="55%" valign="top">
 
-<h3>About Me</h3>
+### 🧑‍💻 About Me
 
 - 🛠️ Full-stack Developer with Cloud Experience
-- 💻 Go Developer & Vim Power User & Rust Learner
+- 💻 Go Developer · Vim Power User · Rust Learner
 - 🔧 Custom PC Building Enthusiast
 - 🍎 Hackintosh User
 - 🎵 Sports & Music Enthusiast
@@ -17,60 +23,46 @@ I'm currently a Computer Science postgraduate student at Fudan University, dedic
 - 📫 [zqzqsb@gmail.com](mailto:zqzqsb@gmail.com)
 
 </td>
+<td width="45%" valign="top" align="center">
 
-<td width="50%" valign="top" style="border: none;">
-<h3>GitHub Stats</h3>
-<div align="center">
-  <div class="stats-container" align="center">
-    <picture>
-      <source
-        srcset="https://awesome-github-stats.azurewebsites.net/user-stats/zqzqsb?cardType=github&theme=github-dark&preferLogin=false"
-        media="(prefers-color-scheme: dark)"
-      />
-      <source
-        srcset="https://awesome-github-stats.azurewebsites.net/user-stats/zqzqsb?cardType=github&theme=default&preferLogin=false"
-        media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
-      />
-      <img 
-        src="https://awesome-github-stats.azurewebsites.net/user-stats/zqzqsb?cardType=github&theme=default&preferLogin=false" 
-        alt="Pray's GitHub Stats" 
-        width="495"
-        height="195"
-        loading="lazy"
-      />
-    </picture>
-  </div>
-</div>
+### 📊 GitHub Stats
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Zqzqsb&theme=github_dark" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Zqzqsb&theme=default" alt="GitHub Stats" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats-eight.vercel.app?user=Zqzqsb&theme=dark&hide_border=true" />
+  <img src="https://github-readme-streak-stats-eight.vercel.app?user=Zqzqsb&theme=default&hide_border=true" alt="Streak Stats" />
+</picture>
+
 </td>
 </tr>
 </table>
 
-<h2 align="left">🚀 Skills</h2>
+### 🚀 Skills
 
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vue-dot-js&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Vim](https://img.shields.io/badge/Vim-019733?style=for-the-badge&logo=vim&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vue-dot-js&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Vim](https://img.shields.io/badge/Vim-019733?style=flat-square&logo=vim&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-<h2 align="left">📈 Contribution Stats</h2>
-
-### GitHub & Gitee Activity
+### 🐍 Contribution Snake
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Zqzqsb/Zqzqsb/blob/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com/Zqzqsb/Zqzqsb/blob/output/github-snake.svg" />
-  <img alt="github-snake" src="https://github.com/Zqzqsb/Zqzqsb/blob/output/github-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zqzqsb/Zqzqsb/output/github-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Zqzqsb/Zqzqsb/output/github-snake.svg" alt="github-snake" />
 </picture>
 
-Check out [my project](https://github.com/Zqzqsb/MultiSourceSnake) to generate your own contribution snake animation combining both GitHub and Gitee activities.
+> Generated by my own project [MultiSourceSnake](https://github.com/Zqzqsb/MultiSourceSnake) — GitHub + Gitee combined 🐍
 
-<h2 align="left">📝 Blog</h2>
-
-Visit my blog for articles and tutorials:
+### 📝 Blog
 
 - [ZQ` Blog](https://blog.zqzqsb.cn)
+
